@@ -1,10 +1,9 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=200&section=header&text=Jibin%20Kunjumon&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Gen%20AI%20%7C%20LLM%20%26%20Agentic%20Systems%20%7C%20RAG%20%7C%20Multi-Agent&descSize=16&descAlignY=55)
 
 <p align="center">
   <a href="https://linkedin.com/in/jibin-kunjumon"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" /></a>
   <a href="mailto:jibz33on@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge" /></a>
   <a href="https://github.com/jibz33on"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" /></a>
-</p> 
+</p>
 
 ---
 
@@ -66,4 +65,3 @@ Production Backends  →  FastAPI · Node.js · GCP · Supabase · Docker · Inn
 ---
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=100&section=footer)
-
