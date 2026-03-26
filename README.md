@@ -4,7 +4,7 @@
   <a href="https://linkedin.com/in/jibin-kunjumon"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" /></a>
   <a href="mailto:jibz33on@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge" /></a>
   <a href="https://github.com/jibz33on"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" /></a>
-</p>
+</p> 
 
 ---
 
